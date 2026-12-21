@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: Apache-2.0
+
+"""rattle-xml: XXE-immune XML 1.0 parser, namespace-aware DOM helpers, and escape-safe XML writer."""
+
+module(
+    name = "rattle_xml",
+    version = "0.1.0",
+)
+
+bazel_dep(name = "rattle")
+
+local_path_override(
+    module_name = "rattle",
+    path = "../rattle/rattle",
+)
